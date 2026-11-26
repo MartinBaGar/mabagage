@@ -15,11 +15,16 @@ mbg-common = { path = "packages/common", editable = true }
 # ---- build / COBY ----
 [feature.build.dependencies]
 pip = "*"
+rdkit = "*"
+openbabel = "*"
 
 [feature.build.pypi-dependencies]
 mbg-build = { path = "packages/build", editable = true }
 COBY = "*"
 matplotlib = "*"
+vermouth = "*"
+auto_martiniM3 = { git = "https://github.com/Martini-Force-Field-Initiative/Automartini_M3.git" }
+mdtraj = "*"
 tqdm = "*"
 
 # ---- analysis / MDAnalysis ----

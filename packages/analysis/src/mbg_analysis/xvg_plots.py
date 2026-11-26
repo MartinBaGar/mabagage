@@ -5,8 +5,8 @@ import sys
 
 import matplotlib.pyplot as plt
 
-from mdproj_common.xvg import read_xvg
-from mdproj_common.plotting import apply_md_style
+from mbg_common.xvg import read_xvg
+from mbg_common.plotting import apply_md_style
 
 
 def plot_xvg(xvg_file, output=None, column=1, **kwargs):
